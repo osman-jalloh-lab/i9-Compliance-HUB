@@ -68,3 +68,7 @@ A modern, AI-powered compliance platform designed for HR professionals to manage
     ```
 
 Open [http://localhost:3000](http://localhost:3000) to see the app.
+
+## License
+
+Copyright (c) 2026 Osman Jalloh / LAVAALL. All rights reserved.
